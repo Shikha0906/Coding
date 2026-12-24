@@ -74,6 +74,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/Shikha0906/Coding/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Shikha0906/Coding/tree/master/0007-reverse-integer) |
+| [0319-bulb-switcher](https://github.com/Shikha0906/Coding/tree/master/0319-bulb-switcher) |
 | [0486-predict-the-winner](https://github.com/Shikha0906/Coding/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/Shikha0906/Coding/tree/master/0877-stone-game) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Shikha0906/Coding/tree/master/1352-product-of-the-last-k-numbers) |
@@ -416,4 +417,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Shikha0906/Coding/tree/master/2097-valid-arrangement-of-pairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Shikha0906/Coding/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->

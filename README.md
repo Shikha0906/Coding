@@ -48,6 +48,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/Shikha0906/Coding/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Shikha0906/Coding/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Shikha0906/Coding/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/Shikha0906/Coding/tree/master/3842-toggle-light-bulbs) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Shikha0906/Coding/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/Shikha0906/Coding/tree/master/3886-sum-of-sortable-integers) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Shikha0906/Coding/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -69,6 +70,7 @@
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Shikha0906/Coding/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Shikha0906/Coding/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Shikha0906/Coding/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3842-toggle-light-bulbs](https://github.com/Shikha0906/Coding/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -116,6 +118,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Shikha0906/Coding/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Shikha0906/Coding/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Shikha0906/Coding/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3842-toggle-light-bulbs](https://github.com/Shikha0906/Coding/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -182,6 +185,7 @@
 | [3536-maximum-product-of-two-digits](https://github.com/Shikha0906/Coding/tree/master/3536-maximum-product-of-two-digits) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Shikha0906/Coding/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Shikha0906/Coding/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3842-toggle-light-bulbs](https://github.com/Shikha0906/Coding/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/Shikha0906/Coding/tree/master/3886-sum-of-sortable-integers) |
 ## Linked List
 |  |

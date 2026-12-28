@@ -94,6 +94,7 @@
 | [3536-maximum-product-of-two-digits](https://github.com/Shikha0906/Coding/tree/master/3536-maximum-product-of-two-digits) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Shikha0906/Coding/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3886-sum-of-sortable-integers](https://github.com/Shikha0906/Coding/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/Shikha0906/Coding/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
@@ -120,6 +121,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/Shikha0906/Coding/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Shikha0906/Coding/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3842-toggle-light-bulbs](https://github.com/Shikha0906/Coding/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Shikha0906/Coding/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -146,6 +148,7 @@
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Shikha0906/Coding/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/Shikha0906/Coding/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Shikha0906/Coding/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/Shikha0906/Coding/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
